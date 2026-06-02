@@ -1,6 +1,9 @@
 # Infrastructure Company Portfolio Website
+A modern portfolio and case-study website showcasing infrastructure projects, engineering capabilities, and corporate operations.
 
-A modern portfolio and case-study website showcasing infrastructure projects, engineering capabilities, and corporate operations. Built with Next.js, TypeScript, and Tailwind CSS.
+## Live Demo
+
+https://hvs-project.vercel.app
 
 ## Features
 
@@ -18,11 +21,14 @@ A modern portfolio and case-study website showcasing infrastructure projects, en
 - React
 - Tailwind CSS
 
-## Status
+- ## Deployment
+
+Hosted on Vercel with automatic deployment from GitHub.
+
 
 ## Status
 
-Completed frontend portfolio project.
+Production-ready responsive portfolio website successfully deployed on Vercel.
 
 Future enhancements:
 - Backend integration
