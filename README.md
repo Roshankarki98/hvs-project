@@ -1,13 +1,13 @@
-# HVS Construction Materials Pvt Ltd
+# Infrastructure Company Portfolio Website
 
-Professional corporate website developed for HVS Construction Materials Pvt Ltd, a highway construction and infrastructure company based in Manipur.
+A modern portfolio and case-study website showcasing infrastructure projects, engineering capabilities, and corporate operations. Built with Next.js, TypeScript, and Tailwind CSS.
 
 ## Features
 
 - Modern responsive design
-- Company profile and achievements
-- Infrastructure project showcase
-- Service and capability sections
+- Corporate profile and company overview
+- Infrastructure project portfolio
+- Engineering and capability showcase
 - Mobile-friendly interface
 - Built with Next.js and TypeScript
 
@@ -20,4 +20,12 @@ Professional corporate website developed for HVS Construction Materials Pvt Ltd,
 
 ## Status
 
-Project under active development.
+## Status
+
+Completed frontend portfolio project.
+
+Future enhancements:
+- Backend integration
+- Database connectivity
+- Admin dashboard improvements
+- Inquiry management system
