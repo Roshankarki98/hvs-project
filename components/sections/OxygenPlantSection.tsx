@@ -18,7 +18,7 @@ export function OxygenPlantSection() {
         <SectionHeader
           badge="Oxygen Plant"
           title={oxygenVertical.title}
-          subtitle="Stated business vertical. Confirm operational details directly with HVS before procurement decisions."
+          subtitle="Medical oxygen cylinder supply supporting healthcare facilities across Manipur."
         />
 
         <DataDisclaimer className="mb-12">
@@ -28,18 +28,25 @@ export function OxygenPlantSection() {
         <div className="grid items-center gap-16 lg:grid-cols-2 lg:gap-20">
           <Reveal direction="left">
             <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-cyan-500/20">
-              <Image
-                src="https://images.unsplash.com/photo-1579684385127-1ef15f558a1c?w=1200&q=85"
-                alt="Medical healthcare infrastructure"
-                fill
-                className="object-cover"
-                sizes="50vw"
-              />
-              <div className="absolute inset-0 bg-gradient-to-tr from-[#040506]/90 via-cyan-950/20 to-transparent" />
-              <VerificationBadge
-                level={oxygenVertical.verification}
-                className="absolute top-5 left-5"
-              />
+            <div className="flex h-full items-center justify-center">
+  <div className="text-center">
+    <p className="text-5xl">🚧</p>
+
+    <h3 className="mt-4 font-display text-2xl font-bold text-white">
+      Coming Soon
+    </h3>
+
+    <p className="mt-3 text-zinc-400">
+      Medical Oxygen Supply
+    </p>
+
+    <p className="mt-2 max-w-sm text-sm text-zinc-500">
+      Official facility photographs and operational details
+      will be updated soon.
+    </p>
+  </div>
+</div>
+             
             </div>
           </Reveal>
 
@@ -77,9 +84,10 @@ export function OxygenPlantSection() {
 
               <div className="flex flex-wrap gap-3">
                 {[
-                  { icon: Shield, text: "Quality systems (confirm)" },
-                  { icon: Truck, text: "Cylinder logistics" },
-                  { icon: HeartPulse, text: "Healthcare supply" },
+                      { icon: Truck, text: "Cylinder logistics" },
+                      { icon: HeartPulse, text: "Healthcare facilities" },
+                      { icon: Shield, text: "Medical oxygen supply" },
+
                 ].map(({ icon: Icon, text }) => (
                   <div
                     key={text}

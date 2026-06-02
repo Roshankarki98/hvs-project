@@ -156,7 +156,7 @@ export function ContactSection() {
                       whileTap={{ scale: 0.98 }}
                       className="btn-luxury flex w-full items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-orange-500 via-orange-600 to-amber-500 py-4 text-sm font-semibold text-white shadow-xl shadow-orange-500/25"
                     >
-                      Submit to HVS
+                      Submit Inquiry
                       <Send className="h-4 w-4" />
                     </motion.button>
                   </div>

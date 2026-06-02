@@ -16,13 +16,24 @@ export function InfrastructureSection() {
     <SectionShell id="machinery">
       <div className="relative overflow-hidden py-[var(--section-py)]">
         <div className="absolute inset-0">
-          <Image
-            src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=85"
-            alt="HVS construction equipment"
-            fill
-            className="object-cover opacity-[0.12]"
-            sizes="100vw"
-          />
+        <div className="flex h-full min-h-[500px] items-center justify-center">
+  <div className="text-center">
+    <p className="text-5xl">🏗️</p>
+
+    <h3 className="mt-4 font-display text-2xl font-bold text-white">
+      Coming Soon
+    </h3>
+
+    <p className="mt-3 text-zinc-400">
+      Project Portfolio
+    </p>
+
+    <p className="mt-2 max-w-sm text-sm text-zinc-500">
+      Project photographs and execution details
+      will be updated soon.
+    </p>
+  </div>
+</div>
           <div className="absolute inset-0 bg-gradient-to-b from-[#040506] via-[#040506]/95 to-[#040506]" />
         </div>
 

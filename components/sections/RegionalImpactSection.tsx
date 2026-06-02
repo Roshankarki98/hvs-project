@@ -24,23 +24,26 @@ export function RegionalImpactSection() {
           <Reveal direction="left">
             <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-white/[0.08]">
               <Image
-                src="https://images.unsplash.com/photo-1469854523086-cc02afe5c88f?w=1200&q=85"
+                src="/images/impact-connectivity.jpg"
                 alt="Northeast India connectivity"
                 fill
                 className="object-cover"
                 sizes="50vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-tr from-[#040506] via-transparent to-orange-900/20" />
-              <GlassCard
-                hover={false}
-                className="absolute bottom-6 left-6 right-6 !rounded-2xl p-6"
-              >
-                <MapPin className="h-6 w-6 text-amber-400" />
-                <p className="font-display mt-3 text-3xl font-bold text-white">
+
+<div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/20 to-transparent" />
+
+              <div className="absolute top-6 left-6 z-20">
+                <MapPin className="h-7 w-7 text-amber-400" />
+
+                <p className="mt-3 font-display text-5xl font-bold text-white drop-shadow-2xl">
                   {totalKm.toFixed(0)}+ km
                 </p>
-                <p className="text-sm text-zinc-500">Highway corridors · HVS execution</p>
-              </GlassCard>
+
+                <p className="mt-1 text-sm text-white/90 drop-shadow-md">
+                  Highway corridors · HVS execution
+                </p>
+              </div>
             </div>
           </Reveal>
 
@@ -82,9 +85,10 @@ export function RegionalImpactSection() {
                 {company.shortName} — Independent. Regional. Accountable.
               </p>
               <p className="mt-2 max-w-2xl text-sm leading-relaxed text-zinc-500">
-                When public infrastructure programs require proven contractors, HVS
-                brings engineering teams, machinery, and execution experience. We
-                partner with government authorities — we are not part of them.
+                When public infrastructure programs require proven contractors,
+                HVS brings engineering teams, machinery, and execution
+                experience. We partner with government authorities — we are not
+                part of them.
               </p>
             </div>
           </GlassCard>

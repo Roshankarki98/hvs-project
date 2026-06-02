@@ -15,8 +15,8 @@ export function CareersSection() {
       <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
         <SectionHeader
           badge="Careers"
-          title="Build Northeast India With HVS"
-          subtitle="Sample role cards for future HR integration. Submit inquiries via the contact form for current openings."
+          title="Work With HVS"
+          subtitle="Contact HVS for current opportunities and workforce requirements."
         />
 
         <DataDisclaimer className="mb-10">
@@ -45,7 +45,7 @@ export function CareersSection() {
                   href="#contact"
                   className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-amber-400 transition-colors hover:text-amber-300"
                 >
-                  Express interest
+                  Contact HVS
                   <ArrowRight className="h-4 w-4" />
                 </a>
               </GlassCard>

@@ -2,7 +2,6 @@
 
 import { brickVertical } from "@/lib/data";
 import { Factory, Leaf, Layers, Package } from "lucide-react";
-import Image from "next/image";
 import { DataDisclaimer } from "../ui/DataDisclaimer";
 import { GlassCard } from "../ui/GlassCard";
 import { Reveal } from "../ui/Reveal";
@@ -49,6 +48,7 @@ export function BrickManufacturingSection() {
                 </GlassCard>
               ))}
             </div>
+
             <div className="mt-6 grid gap-4 sm:grid-cols-3">
               {[
                 { icon: Factory, label: "Production" },
@@ -60,7 +60,7 @@ export function BrickManufacturingSection() {
                   className="flex flex-col items-center gap-3 p-5 text-center"
                 >
                   <Icon className="h-6 w-6 text-amber-400" />
-                  <span className="text-xs font-semibold text-zinc-400">
+                  <span className="text-xs font-bold text-zinc-400">
                     {label}
                   </span>
                 </GlassCard>
@@ -70,18 +70,31 @@ export function BrickManufacturingSection() {
 
           <Reveal direction="left" className="order-1 lg:order-2">
             <div className="group relative aspect-[4/3] overflow-hidden rounded-3xl border border-amber-500/20">
-              <Image
-                src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1200&q=85"
-                alt="Construction materials manufacturing"
-                fill
-                className="object-cover transition-transform duration-[1.2s] group-hover:scale-105"
-                sizes="50vw"
-              />
+              <div className="flex h-full items-center justify-center">
+                <div className="text-center px-6">
+                  <p className="text-6xl">🏭</p>
+
+                  <h3 className="mt-4 font-display text-3xl font-bold text-white">
+                    Coming Soon
+                  </h3>
+
+                  <p className="mt-3 text-zinc-300">
+                    Brick & Building Materials Manufacturing
+                  </p>
+
+                  <p className="mt-2 max-w-sm text-sm text-zinc-400">
+                    Factory photographs and production facility
+                    details will be updated soon.
+                  </p>
+                </div>
+              </div>
+
               <div className="absolute inset-0 bg-gradient-to-t from-[#040506] to-transparent" />
+
               <div className="glass absolute top-6 left-6 flex items-center gap-2.5 rounded-full px-5 py-2.5">
                 <Layers className="h-4 w-4 text-amber-400" />
                 <span className="text-sm font-semibold text-white">
-                  Construction Materials
+                  Manufacturing Facility
                 </span>
               </div>
             </div>

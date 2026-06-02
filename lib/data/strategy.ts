@@ -44,7 +44,7 @@ export const executionDisciplines: ExecutionDiscipline[] = [
       "Road furniture & safety features",
     ],
     image:
-      "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200&q=85",
+      "/images/highway-corridor.jpg",
     icon: "highway",
   },
   {
@@ -59,7 +59,7 @@ export const executionDisciplines: ExecutionDiscipline[] = [
       "Utility coordination",
     ],
     image:
-      "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=85",
+     "/images/road-pavement.jpg",
     icon: "road",
   },
   {
@@ -74,7 +74,7 @@ export const executionDisciplines: ExecutionDiscipline[] = [
       "Retaining & protection works",
     ],
     image:
-      "https://images.unsplash.com/photo-1513828583688-c52646db42f3?w=1200&q=85",
+       "/images/bridge-structural.jpg",
     icon: "bridge",
   },
 ];

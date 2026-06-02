@@ -16,13 +16,31 @@ export function ProjectCard({ project }: { project: HighwayProject }) {
   return (
     <GlassCard className="group overflow-hidden !rounded-3xl p-0" hover>
       <div className="relative h-56 overflow-hidden sm:h-64">
-        <Image
+      <div className="flex h-full w-full items-center justify-center bg-[#040506]">
+  <div className="text-center">
+  <p className="text-6xl">🚧</p>
+
+    <h3 className="mt-4 text-3xl font-bold text-white">
+      Coming Soon
+    </h3>
+
+    <p className="mt-3 text-white">
+      Project Portfolio
+    </p>
+
+    <p className="mt-2 text-sm text-zinc-300">
+      Project photographs and execution details
+      will be updated soon.
+    </p>
+  </div>
+</div>
+       {/* <Image
           src={project.image}
           alt={project.name}
           fill
           className="object-cover transition-transform duration-[1.4s] ease-out group-hover:scale-110"
           sizes="(max-width: 768px) 100vw, 50vw"
-        />
+        />  */}
         <div className="absolute inset-0 bg-gradient-to-t from-[#040506] via-[#040506]/40 to-transparent" />
         <div className="absolute top-5 left-5 flex flex-wrap gap-2">
           <span

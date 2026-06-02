@@ -97,21 +97,22 @@ export const machinery = [
 ];
 
 export const oxygenVertical = {
-  title: "Medical Oxygen & Industrial Gas",
+  title:"Medical Oxygen Supply",
   verification: "illustrative" as const,
-  disclaimer:
-    "Medical oxygen cylinder supply is described as a stated HVS business vertical. Specific plant capacity is not verified in public highway project records — confirm operational details directly with the company.",
-  capabilities: [
-    "Medical oxygen cylinder supply",
-    "Industrial gas for construction sites",
-    "Healthcare logistics across Manipur",
-  ],
-  illustrativeFacts: [
-    { label: "Supply Model", value: "Cylinder distribution", unit: "" },
-    { label: "Purity Target", value: "Medical grade", unit: "(confirm)" },
-    { label: "Coverage", value: "Manipur & NE", unit: "" },
-    { label: "Response", value: "Corporate desk", unit: "" },
-  ],
+ disclaimer: 
+             "Medical oxygen cylinder supply supports healthcare facilities across Manipur. Contact HVS directly for service availability and operational details.",
+
+      capabilities: [
+              "Medical oxygen cylinder supply",
+              "Healthcare facility support",
+              "Healthcare logistics across Manipur",
+        ],
+        illustrativeFacts: [
+          { label: "Supply Model", value: "Cylinder Distribution", unit: "" },
+          { label: "Service Type", value: "Medical Oxygen Supply", unit: "" },
+          { label: "Coverage", value: "Manipur", unit: "" },
+          { label: "Support", value: "Healthcare Facilities", unit: "" },
+        ],
 };
 
 export const brickVertical = {

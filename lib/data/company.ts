@@ -13,12 +13,12 @@ export const company: CompanyInfo = {
   incorporated: "15 November 1996",
   status: "Active (Unlisted)",
   registeredAddress:
-    "Patsoi Part I, New Cachar Road, Imphal, Manipur — 795001",
+  "Imphal, Manipur, India",
   principalAddress:
-    "Patsoi Part I N.C. Road, Imphal West, Manipur — 795113",
+  "Regional Operations Office, Manipur",
   location: "Imphal, Manipur, India",
-  emailOfficial: "hvs_construction@rediffmail.com",
-  phone: "Contact via inquiry form",
+  emailOfficial: "contact@infranexus-demo.com",
+  phone: "Available on request",
   managingDirector: "Huidrom Vikramjit Singh",
   directors: [
     "Huidrom Vikramjit Singh (Managing Director)",

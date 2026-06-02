@@ -89,12 +89,13 @@ export function Footer() {
         </div>
 
         <div className="mt-16 space-y-3 border-t border-white/[0.06] pt-10">
-          <p className="text-xs leading-relaxed text-zinc-600">
-            {company.legalName} is an independent private infrastructure company.
-            It is not owned by, affiliated with, or a subsidiary of NHIDCL or any
-            government agency. Where public works are referenced, government
-            clients and project authorities are identified at the project level only.
-          </p>
+        <p className="text-xs leading-relaxed text-zinc-600">
+  This website is an educational case study and portfolio project created
+  for learning purposes. Company information, project references and
+  infrastructure data are presented for research and demonstration only.
+  This website is not an official website of any organization and should
+  not be used for procurement, hiring, investment or business decisions.
+</p>
           <div className="flex flex-col justify-between gap-4 sm:flex-row">
             <p className="text-sm text-zinc-600">
               © {year} {company.legalName}

@@ -1,6 +1,6 @@
 "use client";
 
-import { brandPillars, company, verifiedStats } from "@/lib/data";
+import { brandPillars, verifiedStats } from "@/lib/data";
 import { easeLuxury } from "@/lib/motion";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, MapPin } from "lucide-react";
@@ -26,18 +26,19 @@ export function HeroSection() {
     >
       <div className="pointer-events-none absolute top-0 left-0 right-0 z-[4] h-[3%] bg-black/90" />
       <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-[4] h-[3%] bg-black/90" />
-      <motion.div style={{ y: imageY }} className="absolute inset-0 scale-110">
+
+      <motion.div style={{ y: imageY }} className="absolute inset-0">
         <div className="absolute inset-0 overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1920&q=90"
-            alt="HVS highway infrastructure construction"
+            src="/images/hero-road-construction.jpg"
+            alt="HVS Infrastructure highway construction in Northeast India"
             fill
             priority
-            className="object-cover animate-ken-burns"
+            className="object-cover"
             sizes="100vw"
           />
         </div>
-        <div className="absolute inset-0 bg-[#040506]/55" />
+        <div className="absolute inset-0 bg-[#040506]/40" />
         <CinematicOverlay />
         <div className="absolute inset-0 grid-pattern opacity-25" />
       </motion.div>
@@ -50,6 +51,7 @@ export function HeroSection() {
         className="relative z-10 mx-auto w-full max-w-7xl px-6 pt-36 pb-28 lg:px-10 lg:pt-44 lg:pb-36"
       >
         <div className="max-w-5xl">
+
           <motion.div
             initial={{ opacity: 0, y: 24, filter: "blur(10px)" }}
             animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
@@ -58,7 +60,7 @@ export function HeroSection() {
           >
             <MapPin className="h-4 w-4 text-amber-400" />
             <span className="text-sm font-medium tracking-wide text-zinc-200">
-              Independent Infrastructure · Manipur · Est. 1996
+              NHIDCL Empanelled · Patsoi, Imphal, Manipur · Est. 1996
             </span>
           </motion.div>
 
@@ -78,10 +80,10 @@ export function HeroSection() {
             className="font-display text-[2.4rem] font-extrabold leading-[1.05] tracking-tight text-white sm:text-6xl md:text-7xl lg:text-[5.5rem]"
           >
             Building{" "}
-            <span className="gradient-text">Infrastructure</span>
+            <span className="gradient-text">the Roads</span>
             <br />
-            That Moves <span className="gradient-text-subtle">Northeast</span>{" "}
-            Forward
+            That Connect{" "}
+            <span className="gradient-text-subtle">Northeast India</span>
           </motion.h1>
 
           <motion.p
@@ -90,8 +92,12 @@ export function HeroSection() {
             transition={{ duration: 0.9, delay: 0.7, ease: easeLuxury }}
             className="mt-8 max-w-2xl text-lg leading-[1.85] text-zinc-400 sm:text-xl"
           >
-            <span className="font-medium text-zinc-200">{company.tradeName}</span>{" "}
-            — {company.tagline}
+            Delivering highway and infrastructure projects across Northeast
+            India since{" "}
+            <span className="font-medium text-zinc-200">1996</span>, with{" "}
+            <span className="font-medium text-zinc-200">₹871+ Cr</span> in
+            verified project value and active{" "}
+            <span className="font-medium text-zinc-200">NHIDCL contracts</span>.
           </motion.p>
 
           <motion.p
@@ -100,7 +106,7 @@ export function HeroSection() {
             transition={{ delay: 0.8, duration: 0.7 }}
             className="mt-4 text-sm text-zinc-500"
           >
-            {company.heroStatement}
+            70.21 km of verified road length across Manipur and Northeast India.
           </motion.p>
 
           <motion.div
@@ -109,19 +115,21 @@ export function HeroSection() {
             transition={{ duration: 0.9, delay: 0.9, ease: easeLuxury }}
             className="mt-12 flex flex-wrap gap-4"
           >
+            
             <Link
-              href="#capabilities"
+              href="#projects"
               className="btn-luxury group inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-orange-500 via-orange-600 to-amber-500 px-9 py-4 text-sm font-semibold text-white shadow-2xl shadow-orange-500/30"
             >
-              Our Capability
+              View Our Projects
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
-            <Link
-              href="#ongoing"
+            <a
+              href="/hvs-company-profile.pdf"
+              download
               className="glass inline-flex items-center gap-2.5 rounded-full px-9 py-4 text-sm font-semibold text-white"
             >
-              View Projects
-            </Link>
+              Download Company Profile
+            </a>
           </motion.div>
 
           <motion.div
@@ -169,6 +177,7 @@ export function HeroSection() {
               </motion.div>
             ))}
           </motion.div>
+
         </div>
       </motion.div>
 
